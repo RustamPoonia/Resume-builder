@@ -1,170 +1,77 @@
 <div align="center">
-🧾 Resume Builder Backend API
 
-A backend-focused Resume Builder system designed to handle authentication, resume management, subscriptions, payments, cloud storage, and email workflows.
+# 🚀 ResumeCraft – Resume Builder Backend API
 
-Built to understand real-world backend architecture and business logic, beyond basic CRUD applications.
+A backend-focused Resume Builder system designed to handle **secure authentication, resume management, subscription-based access, payments, cloud storage, and email workflows**.
+
+Built to understand and implement **real-world backend architecture and business logic**, beyond basic CRUD applications.
 
 </div>
-🚀 Tech Stack & Tools
+
+---
+
+## 🛠️ Technologies Used
+
 <div align="center">
 
+<img src="https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=java&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Security-JWT-success?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-NoSQL-green?style=for-the-badge&logo=mongodb&logoColor=white"/>
 
+<br/>
 
+<img src="https://img.shields.io/badge/JWT-Authentication-blue?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudinary-Image%20Storage-blue?style=for-the-badge&logo=cloudinary&logoColor=white"/>
+<img src="https://img.shields.io/badge/Razorpay-Payment%20Gateway-0C2451?style=for-the-badge&logo=razorpay&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaMail-Email%20Service-red?style=for-the-badge"/>
 
+<br/>
 
-
-
-
-
-
-
-
-
-
-
-
-
+<img src="https://img.shields.io/badge/Maven-Build-yellow?style=for-the-badge&logo=apachemaven&logoColor=black"/>
+<img src="https://img.shields.io/badge/Swagger-OpenAPI-green?style=for-the-badge&logo=swagger&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-API%20Testing-orange?style=for-the-badge&logo=postman&logoColor=white"/>
 
 </div>
-📌 What This Project Does
 
-Handles secure user authentication with JWT
+---
 
-Enforces email verification before full access
+## 📌 Project Overview
 
-Allows users to create, update, and manage resumes
+This project implements the **backend of a Resume Builder application**, focusing on **secure user management, resume CRUD operations, and subscription-based feature access**.
 
-Implements free & paid subscription plans
+Users can create and manage resumes, upload images, unlock premium features through payments, and share resumes via email — all handled through **secure and well-structured REST APIs**.
 
-Unlocks premium resume features after successful payment
+---
 
-Stores images securely using cloud storage
+## 🚀 Features
 
-Sends resumes as PDF attachments via email
+### 🔐 Authentication & Security
+- User registration and login
+- JWT-based authentication and authorization
+- Email verification with token and expiry
+- Secure access to protected endpoints
 
-This project focuses entirely on backend responsibility and workflows.
+### 📝 Resume Management
+- Create, update, fetch, and delete resumes
+- Structured resume sections (profile, education, skills, projects, experience, etc.)
+- Ownership checks to ensure users access only their data
 
-🔐 Authentication & Security Flow
+### 💼 Subscription & Payment Model
+- Free and paid subscription plans
+- Premium resume features restricted to paid users
+- Secure payment workflow:
+  - Order creation
+  - Payment verification
+  - Automatic subscription upgrade
 
-User registers → verification email is sent
+### ☁️ Cloud & Email Services
+- Image uploads using Cloudinary
+- Resume thumbnails and profile image handling
+- Email verification and resume sharing with PDF attachments
 
-Account activated only after email verification
+---
 
-User logs in → receives JWT token
+## 🔗 Important API Endpoints
 
-Token is required for all protected APIs
-
-Ownership checks ensure users access only their own resumes
-
-💼 Subscription & Payment Model
-
-Free Plan
-
-Basic resume features
-
-Limited templates
-
-Paid Plan
-
-Premium templates
-
-Additional resume customization options
-
-Payment Flow:
-
-Order creation
-
-Payment verification
-
-Subscription upgrade
-
-Premium access unlocked automatically
-
-☁️ External Services Used
-Service	Purpose
-Cloudinary	Profile images & resume thumbnails
-Razorpay	Secure payment processing
-Java Mail	Email verification & resume sharing
-MongoDB	Resume & user data storage
-🔗 Important API Endpoints (Sample)
-
-(Endpoints can be updated based on implementation)
-
-🔑 Authentication
-POST   /api/auth/register
-POST   /api/auth/login
-GET    /api/auth/verify-email
-
-📝 Resume Management
-POST   /api/resumes
-GET    /api/resumes
-GET    /api/resumes/{id}
-PUT    /api/resumes/{id}
-DELETE /api/resumes/{id}
-
-💳 Payments
-POST   /api/payments/create-order
-POST   /api/payments/verify
-GET    /api/payments/history
-
-📧 Email
-POST   /api/email/send-resume
-
-🧱 Backend Architecture
-controller  → handles API requests
-service     → business logic
-repository  → database operations
-security    → JWT & access control
-dto         → request / response models
-exception  → global error handling
-
-
-Clean separation ensures maintainability and scalability.
-
-▶️ Running the Project Locally
-Prerequisites
-
-Java 17+
-
-Maven
-
-MongoDB
-
-git clone <your-repo-url>
-cd resume-builder-backend
-mvn spring-boot:run
-
-🔐 Configuration
-
-Sensitive values are configured via environment variables or application.properties:
-
-spring.data.mongodb.uri=
-jwt.secret=
-cloudinary.api.key=
-cloudinary.api.secret=
-razorpay.key.id=
-razorpay.key.secret=
-spring.mail.username=
-spring.mail.password=
-
-🎯 Why This Project Matters
-
-This project helped me understand:
-
-How backend systems work in real products
-
-Payment verification & subscription logic
-
-Secure authentication & authorization
-
-Cloud integrations & email workflows
-
-It goes far beyond simple CRUD and reflects production-level backend thinking.
-
-👨‍💻 Author
-
-Rustam Poonia
-Backend Developer | Java & Spring Boot
-
-⭐ If you find this project useful, feel free to star the repository.
+### 🔑 Authentication
