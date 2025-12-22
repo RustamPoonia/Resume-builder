@@ -75,3 +75,110 @@ Users can create and manage resumes, upload images, unlock premium features thro
 ## 🔗 Important API Endpoints
 
 ### 🔑 Authentication
+
+POST /api/auth/register
+POST /api/auth/login
+GET /api/auth/verify-email
+
+### 📝 Resume
+POST /api/resumes
+GET /api/resumes
+GET /api/resumes/{id}
+PUT /api/resumes/{id}
+DELETE /api/resumes/{id}
+
+### 💳 Payments
+POST /api/payments/create-order
+POST /api/payments/verify
+GET /api/payments/history
+
+### 📧 Email
+POST /api/email/send-resume
+
+---
+
+## 📘 API Documentation (Swagger)
+
+This project uses **Swagger / OpenAPI** for interactive API documentation.
+
+Once the application is running, Swagger UI is available at:
+
+http://localhost:8080/swagger-ui/index.html
+
+### 🔐 Authorization in Swagger
+1. Call Login API to get JWT token  
+2. Click **Authorize**  
+3. Enter:
+Bearer <your-jwt-token>
+
+---
+
+## 🧱 Backend Architecture
+
+controller  → request handling
+service     → business logic
+repository  → database access
+security    → JWT & authorization
+dto         → request / response models
+exception  → global error handling
+
+---
+
+##🔐 Configuration
+
+Configure sensitive values using environment variables or application.properties:
+
+spring.data.mongodb.uri=
+jwt.secret=
+cloudinary.api.key=
+cloudinary.api.secret=
+razorpay.key.id=
+razorpay.key.secret=
+spring.mail.username=
+spring.mail.password=
+
+---
+
+🎯 Why This Project
+
+This project was built to move beyond basic CRUD applications and understand how real backend systems handle authentication, payments, subscriptions, and secure data access.
+
+👨‍💻 Author
+
+Rustam Poonia
+Backend Developer | Java & Spring Boot
+
+⭐ If you find this project useful, feel free to star the repository.
+
+
+---
+
+## 🧠 Golden Rule (Never forget this)
+
+> Every  
+> ```bash  
+> MUST be closed with  
+> ```  
+
+Before you write:
+- headings
+- emojis
+- normal text
+
+---
+
+## ✅ Why this WILL fix it
+- Code blocks are properly closed
+- Headings are outside code blocks
+- GitHub renders sections normally
+- No more “everything in copy zone”
+
+---
+
+### If you want
+Paste your **entire README** here and I’ll:
+- Fix **every Markdown issue**
+- Align spacing perfectly
+- Make it **GitHub-preview flawless**
+
+You’re very close — this is a **small syntax issue**, not a concept problem 👍
