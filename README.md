@@ -1,6 +1,11 @@
+![Status](https://img.shields.io/badge/Status-Backend%20Complete-success)
+
+
 <div align="center">
 
 # 🚀 ResumeCraft – Resume Builder Backend API
+
+Backend-focused project showcasing real-world authentication, subscription, and payment workflows.
 
 A backend-focused Resume Builder system designed to handle **secure authentication, resume management, subscription-based access, payments, cloud storage, and email workflows**.
 
