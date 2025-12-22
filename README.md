@@ -128,6 +128,7 @@ exception  → global error handling
 
 Configure sensitive values using environment variables or application.properties:
 
+```bash
 spring.data.mongodb.uri=
 jwt.secret=
 cloudinary.api.key=
@@ -136,7 +137,7 @@ razorpay.key.id=
 razorpay.key.secret=
 spring.mail.username=
 spring.mail.password=
-
+```
 ---
 
 ## 🎯 Why This Project
@@ -152,25 +153,5 @@ Backend Developer | Java & Spring Boot
 
 
 ---
-
-## 🧠 Golden Rule (Never forget this)
-
-> Every  
-> ```bash  
-> MUST be closed with  
-> ```  
-
-Before you write:
-- headings
-- emojis
-- normal text
-
----
-
-## ✅ Why this WILL fix it
-- Code blocks are properly closed
-- Headings are outside code blocks
-- GitHub renders sections normally
-- No more “everything in copy zone”
 
 ---
